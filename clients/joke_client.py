@@ -14,7 +14,7 @@ class JokeClient:
             return None
         
         if response.status_code != 200:
-            print(f"Failed to get joke")
+            print(f"Failed to get joke: {response.status_code}")
             return None
         
         return response.json()

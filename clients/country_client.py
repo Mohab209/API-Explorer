@@ -6,8 +6,8 @@ load_dotenv()
 
 class CountryClient():
     def __init__(self):
-        self.base_url = "https://api.restcountries.com/countries/v5"
-        self.api_key = os.getenv("RESTCOUNTRIES_API_KEY")
+        self.base_url: str = "https://api.restcountries.com/countries/v5"
+        self.api_key: str = os.getenv("RESTCOUNTRIES_API_KEY")
     
     def get_country(self, name: str) -> dict | None:
         url = f"{self.base_url}/names.common/{name.lower()}"
@@ -21,7 +21,7 @@ class CountryClient():
             print(f"Country {name} not found")
             return None
         if response.status_code != 200:
-            print(f"Failed")
+            print(f"Failed: {response.status_code}")
             return None
         
         data = response.json()
