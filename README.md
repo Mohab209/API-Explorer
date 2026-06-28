@@ -49,14 +49,6 @@ python explorer.py weather Cairo
 python explorer.py weather Alexandria
 ```
 
-**Available cities:**
-
-- Cairo
-- Alexandria
-- Giza
-- Luxor
-- Aswan
-
 ---
 
 ## Save Results to a JSON File
