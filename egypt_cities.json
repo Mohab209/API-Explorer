@@ -1,0 +1,74 @@
+{
+  "cairo": {
+    "lat": 30.04,
+    "lon": 31.24
+  },
+  "alexandria": {
+    "lat": 31.2,
+    "lon": 29.92
+  },
+  "giza": {
+    "lat": 30.01,
+    "lon": 31.21
+  },
+  "obour": {
+    "lat": 30.23,
+    "lon": 31.48
+  },
+  "mansoura": {
+    "lat": 31.04,
+    "lon": 31.38
+  },
+  "tanta": {
+    "lat": 30.79,
+    "lon": 31.0
+  },
+  "zagazig": {
+    "lat": 30.59,
+    "lon": 31.5
+  },
+  "ismailia": {
+    "lat": 30.6,
+    "lon": 32.27
+  },
+  "suez": {
+    "lat": 29.97,
+    "lon": 32.53
+  },
+  "port said": {
+    "lat": 31.26,
+    "lon": 32.3
+  },
+  "fayoum": {
+    "lat": 29.31,
+    "lon": 30.84
+  },
+  "minya": {
+    "lat": 28.09,
+    "lon": 30.76
+  },
+  "assiut": {
+    "lat": 27.18,
+    "lon": 31.18
+  },
+  "sohag": {
+    "lat": 26.56,
+    "lon": 31.69
+  },
+  "luxor": {
+    "lat": 25.69,
+    "lon": 32.64
+  },
+  "aswan": {
+    "lat": 24.09,
+    "lon": 32.9
+  },
+  "hurghada": {
+    "lat": 27.26,
+    "lon": 33.81
+  },
+  "sharm el sheikh": {
+    "lat": 27.92,
+    "lon": 34.33
+  }
+}

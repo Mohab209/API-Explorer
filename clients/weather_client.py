@@ -1,7 +1,8 @@
 import requests
 import json
+from pathlib import Path
 
-with open("egypt_cities.json", "r", encoding="utf-8") as f:
+with open(Path(__file__).resolve().parent.parent / "egypt_cities.json", "r", encoding="utf-8") as f:
     CITIES = json.load(f)
 
 class WeatherClient():

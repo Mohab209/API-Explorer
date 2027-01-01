@@ -5,7 +5,7 @@ A simple CLI tool to fetch data from various free APIs and optionally save the r
 ## Features
 
 - 😂 Get a random joke
-- 🌍 Look up country information:
+- 🌍 Look up country information
 - 🌤️ Check current weather in Egyptian cities
 - 💾 Optionally save any result to a JSON file
 
@@ -23,6 +23,12 @@ venv\Scripts\activate
 
 pip install -r requirements.txt
 ```
+
+---
+
+Requires Python 3.12 or newer. On macOS/Linux activate with `source venv/bin/activate`.
+
+The `country` command needs a REST Countries API key: copy `.env.example` to `.env` and set `RESTCOUNTRIES_API_KEY`.
 
 ---
 
@@ -72,6 +78,8 @@ api-explorer/
 │   ├── country_client.py
 │   └── weather_client.py
 ├── explorer.py
+├── egypt_cities.json
+├── .env.example
 ├── requirements.txt
 └── README.md
 ```
