@@ -1,11 +1,13 @@
 # API Explorer 🔍
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![CLI](https://img.shields.io/badge/CLI-555555?style=flat-square)
+
 A simple CLI tool to fetch data from various free APIs and optionally save the results to JSON files.
 
 ## Features
 
 - 😂 Get a random joke
-- 🌍 Look up country information:
+- 🌍 Look up country information
 - 🌤️ Check current weather in Egyptian cities
 - 💾 Optionally save any result to a JSON file
 
@@ -23,6 +25,12 @@ venv\Scripts\activate
 
 pip install -r requirements.txt
 ```
+
+---
+
+Requires Python 3.12 or newer. On macOS/Linux activate with `source venv/bin/activate`.
+
+The `country` command needs a REST Countries API key: create a `.env` file containing `RESTCOUNTRIES_API_KEY=your_key`.
 
 ---
 
@@ -48,6 +56,8 @@ python explorer.py country brazil
 python explorer.py weather Cairo
 python explorer.py weather Alexandria
 ```
+
+> The `weather` command reads city coordinates from `egypt_cities.json`, which is not included in this repository yet.
 
 ---
 
@@ -86,7 +96,6 @@ api-explorer/
 
 ---
 
-## Author
+**Mohab Ahmed** · Junior Data Analyst | Data Analysis Instructor | PL-300
 
-**Mohab Ahmed**  
-Data Analyst
+[LinkedIn](https://www.linkedin.com/in/mohabhigazy) · [More projects](https://github.com/Mohab209)
